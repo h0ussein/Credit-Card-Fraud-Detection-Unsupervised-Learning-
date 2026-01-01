@@ -1,0 +1,1 @@
+the data is to large you can download it from https://www.kaggle.com/datasets/mlg-ulb/creditcardfraud
